@@ -1,0 +1,10 @@
+1. npm install class-validator class-transformer --> this is alternative of express-validator(joi) in express js
+
+
+2.npm install @nestjs/graphql @nestjs/apollo @apollo/server graphql
+
+3. npm install class-validator class-transformer
+
+4.npm install @nestjs/mongoose mongoose
+
+5.npm install @as-integrations/express5
